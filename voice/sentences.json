@@ -1,0 +1,147 @@
+{
+ "full_duration": 67.38225,
+ "sentence_sum_raw": 79.091291,
+ "scale": 0.8519553688913739,
+ "sentences": [
+  {
+   "sentence": "A runner survived nine days lost in the Sahara, drinking bat blood and urine.",
+   "start": 0.0,
+   "end": 3.801,
+   "duration": 3.801,
+   "words": 14
+  },
+  {
+   "sentence": "In nineteen ninety four, Italian pentathlete Mauro Prosperi entered Morocco's Marathon des Sables, two hundred fifty one kilometres.",
+   "start": 3.801,
+   "end": 9.444,
+   "duration": 5.644,
+   "words": 18
+  },
+  {
+   "sentence": "He trained forty kilometres daily, carrying food and compass; water waited at checkpoints.",
+   "start": 9.444,
+   "end": 13.346,
+   "duration": 3.902,
+   "words": 13
+  },
+  {
+   "sentence": "Day four brought forty six degree heat and an eight hour sandstorm.",
+   "start": 13.346,
+   "end": 16.591,
+   "duration": 3.245,
+   "words": 12
+  },
+  {
+   "sentence": "Mauro kept running, fearing burial if he stopped.",
+   "start": 16.591,
+   "end": 19.155,
+   "duration": 2.564,
+   "words": 8
+  },
+  {
+   "sentence": "Luckily, he survived.",
+   "start": 19.155,
+   "end": 20.558,
+   "duration": 1.403,
+   "words": 3
+  },
+  {
+   "sentence": "Unluckily, every marker vanished, his bottle was nearly empty, and nobody was anywhere.",
+   "start": 20.558,
+   "end": 24.51,
+   "duration": 3.952,
+   "words": 13
+  },
+  {
+   "sentence": "Remembering his grandfather's wartime advice, he saved urine in a spare bottle, rationing every sip.",
+   "start": 24.51,
+   "end": 28.892,
+   "duration": 4.381,
+   "words": 15
+  },
+  {
+   "sentence": "A helicopter passed, but his tiny flare went unseen in the desert sun.",
+   "start": 28.892,
+   "end": 32.314,
+   "duration": 3.422,
+   "words": 13
+  },
+  {
+   "sentence": "He sheltered in an abandoned marabout shrine, planted an Italian flag, and ate bats, lizards and beetles.",
+   "start": 32.314,
+   "end": 37.377,
+   "duration": 5.063,
+   "words": 17
+  },
+  {
+   "sentence": "Another aircraft missed his smoke in a second sandstorm.",
+   "start": 37.377,
+   "end": 40.218,
+   "duration": 2.842,
+   "words": 9
+  },
+  {
+   "sentence": "Despair nearly ended him, but morning brought resolve.",
+   "start": 40.218,
+   "end": 43.186,
+   "duration": 2.968,
+   "words": 8
+  },
+  {
+   "sentence": "Think of a body as a leaking water tank: every drop bought another hour.",
+   "start": 43.186,
+   "end": 46.684,
+   "duration": 3.498,
+   "words": 14
+  },
+  {
+   "sentence": "He walked at dawn and evening, rested in shade, squeezed roots, and hunted snakes and lizards.",
+   "start": 46.684,
+   "end": 51.04,
+   "duration": 4.356,
+   "words": 16
+  },
+  {
+   "sentence": "On day eight, an oasis puddle appeared.",
+   "start": 51.04,
+   "end": 53.175,
+   "duration": 2.135,
+   "words": 7
+  },
+  {
+   "sentence": "His swollen throat forced him to sip for hours.",
+   "start": 53.175,
+   "end": 55.436,
+   "duration": 2.261,
+   "words": 9
+  },
+  {
+   "sentence": "Next day, goat tracks led to a Tuareg girl, her grandmother, mint tea and a camel.",
+   "start": 55.436,
+   "end": 59.741,
+   "duration": 4.306,
+   "words": 16
+  },
+  {
+   "sentence": "He had wandered two hundred ninety one kilometres into Algeria, losing fifteen kilos.",
+   "start": 59.741,
+   "end": 63.517,
+   "duration": 3.776,
+   "words": 13
+  },
+  {
+   "sentence": "Recovery took almost two years.",
+   "start": 63.517,
+   "end": 65.273,
+   "duration": 1.756,
+   "words": 5
+  },
+  {
+   "sentence": "Then Mauro returned to race the Sahara again.",
+   "start": 65.273,
+   "end": 67.382,
+   "duration": 2.109,
+   "words": 8
+  }
+ ]
+}

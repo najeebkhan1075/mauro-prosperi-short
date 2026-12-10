@@ -1,0 +1,1157 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.084
+ },
+ {
+  "word": "runner",
+  "start": 0.124,
+  "end": 0.419
+ },
+ {
+  "word": "survived",
+  "start": 0.459,
+  "end": 0.837
+ },
+ {
+  "word": "nine",
+  "start": 0.877,
+  "end": 1.087
+ },
+ {
+  "word": "days",
+  "start": 1.127,
+  "end": 1.338
+ },
+ {
+  "word": "lost",
+  "start": 1.378,
+  "end": 1.588
+ },
+ {
+  "word": "in",
+  "start": 1.628,
+  "end": 1.754
+ },
+ {
+  "word": "the",
+  "start": 1.794,
+  "end": 1.962
+ },
+ {
+  "word": "Sahara,",
+  "start": 2.002,
+  "end": 2.339
+ },
+ {
+  "word": "drinking",
+  "start": 2.379,
+  "end": 2.757
+ },
+ {
+  "word": "bat",
+  "start": 2.797,
+  "end": 2.966
+ },
+ {
+  "word": "blood",
+  "start": 3.006,
+  "end": 3.258
+ },
+ {
+  "word": "and",
+  "start": 3.298,
+  "end": 3.466
+ },
+ {
+  "word": "urine.",
+  "start": 3.506,
+  "end": 3.801
+ },
+ {
+  "word": "In",
+  "start": 3.801,
+  "end": 3.913
+ },
+ {
+  "word": "nineteen",
+  "start": 3.953,
+  "end": 4.289
+ },
+ {
+  "word": "ninety",
+  "start": 4.329,
+  "end": 4.59
+ },
+ {
+  "word": "four,",
+  "start": 4.63,
+  "end": 4.854
+ },
+ {
+  "word": "Italian",
+  "start": 4.894,
+  "end": 5.192
+ },
+ {
+  "word": "pentathlete",
+  "start": 5.232,
+  "end": 5.68
+ },
+ {
+  "word": "Mauro",
+  "start": 5.72,
+  "end": 5.944
+ },
+ {
+  "word": "Prosperi",
+  "start": 5.984,
+  "end": 6.32
+ },
+ {
+  "word": "entered",
+  "start": 6.36,
+  "end": 6.659
+ },
+ {
+  "word": "Morocco's",
+  "start": 6.699,
+  "end": 7.072
+ },
+ {
+  "word": "Marathon",
+  "start": 7.112,
+  "end": 7.448
+ },
+ {
+  "word": "des",
+  "start": 7.488,
+  "end": 7.637
+ },
+ {
+  "word": "Sables,",
+  "start": 7.677,
+  "end": 7.975
+ },
+ {
+  "word": "two",
+  "start": 8.015,
+  "end": 8.165
+ },
+ {
+  "word": "hundred",
+  "start": 8.205,
+  "end": 8.503
+ },
+ {
+  "word": "fifty",
+  "start": 8.543,
+  "end": 8.767
+ },
+ {
+  "word": "one",
+  "start": 8.807,
+  "end": 8.956
+ },
+ {
+  "word": "kilometres.",
+  "start": 8.996,
+  "end": 9.444
+ },
+ {
+  "word": "He",
+  "start": 9.444,
+  "end": 9.557
+ },
+ {
+  "word": "trained",
+  "start": 9.597,
+  "end": 9.898
+ },
+ {
+  "word": "forty",
+  "start": 9.938,
+  "end": 10.164
+ },
+ {
+  "word": "kilometres",
+  "start": 10.204,
+  "end": 10.617
+ },
+ {
+  "word": "daily,",
+  "start": 10.657,
+  "end": 10.92
+ },
+ {
+  "word": "carrying",
+  "start": 10.96,
+  "end": 11.299
+ },
+ {
+  "word": "food",
+  "start": 11.339,
+  "end": 11.527
+ },
+ {
+  "word": "and",
+  "start": 11.567,
+  "end": 11.717
+ },
+ {
+  "word": "compass;",
+  "start": 11.757,
+  "end": 12.096
+ },
+ {
+  "word": "water",
+  "start": 12.136,
+  "end": 12.361
+ },
+ {
+  "word": "waited",
+  "start": 12.401,
+  "end": 12.664
+ },
+ {
+  "word": "at",
+  "start": 12.704,
+  "end": 12.817
+ },
+ {
+  "word": "checkpoints.",
+  "start": 12.857,
+  "end": 13.346
+ },
+ {
+  "word": "Day",
+  "start": 13.346,
+  "end": 13.511
+ },
+ {
+  "word": "four",
+  "start": 13.551,
+  "end": 13.757
+ },
+ {
+  "word": "brought",
+  "start": 13.797,
+  "end": 14.127
+ },
+ {
+  "word": "forty",
+  "start": 14.167,
+  "end": 14.415
+ },
+ {
+  "word": "six",
+  "start": 14.455,
+  "end": 14.62
+ },
+ {
+  "word": "degree",
+  "start": 14.66,
+  "end": 14.949
+ },
+ {
+  "word": "heat",
+  "start": 14.989,
+  "end": 15.195
+ },
+ {
+  "word": "and",
+  "start": 15.235,
+  "end": 15.4
+ },
+ {
+  "word": "an",
+  "start": 15.44,
+  "end": 15.564
+ },
+ {
+  "word": "eight",
+  "start": 15.604,
+  "end": 15.851
+ },
+ {
+  "word": "hour",
+  "start": 15.891,
+  "end": 16.098
+ },
+ {
+  "word": "sandstorm.",
+  "start": 16.138,
+  "end": 16.591
+ },
+ {
+  "word": "Mauro",
+  "start": 16.591,
+  "end": 16.866
+ },
+ {
+  "word": "kept",
+  "start": 16.906,
+  "end": 17.134
+ },
+ {
+  "word": "running,",
+  "start": 17.174,
+  "end": 17.585
+ },
+ {
+  "word": "fearing",
+  "start": 17.625,
+  "end": 17.99
+ },
+ {
+  "word": "burial",
+  "start": 18.03,
+  "end": 18.35
+ },
+ {
+  "word": "if",
+  "start": 18.39,
+  "end": 18.527
+ },
+ {
+  "word": "he",
+  "start": 18.567,
+  "end": 18.704
+ },
+ {
+  "word": "stopped.",
+  "start": 18.744,
+  "end": 19.155
+ },
+ {
+  "word": "Luckily,",
+  "start": 19.155,
+  "end": 19.696
+ },
+ {
+  "word": "he",
+  "start": 19.736,
+  "end": 19.917
+ },
+ {
+  "word": "survived.",
+  "start": 19.957,
+  "end": 20.558
+ },
+ {
+  "word": "Unluckily,",
+  "start": 20.558,
+  "end": 20.992
+ },
+ {
+  "word": "every",
+  "start": 21.032,
+  "end": 21.269
+ },
+ {
+  "word": "marker",
+  "start": 21.309,
+  "end": 21.585
+ },
+ {
+  "word": "vanished,",
+  "start": 21.625,
+  "end": 22.02
+ },
+ {
+  "word": "his",
+  "start": 22.06,
+  "end": 22.217
+ },
+ {
+  "word": "bottle",
+  "start": 22.257,
+  "end": 22.534
+ },
+ {
+  "word": "was",
+  "start": 22.574,
+  "end": 22.731
+ },
+ {
+  "word": "nearly",
+  "start": 22.771,
+  "end": 23.048
+ },
+ {
+  "word": "empty,",
+  "start": 23.088,
+  "end": 23.364
+ },
+ {
+  "word": "and",
+  "start": 23.404,
+  "end": 23.562
+ },
+ {
+  "word": "nobody",
+  "start": 23.602,
+  "end": 23.878
+ },
+ {
+  "word": "was",
+  "start": 23.918,
+  "end": 24.076
+ },
+ {
+  "word": "anywhere.",
+  "start": 24.116,
+  "end": 24.51
+ },
+ {
+  "word": "Remembering",
+  "start": 24.51,
+  "end": 24.964
+ },
+ {
+  "word": "his",
+  "start": 25.004,
+  "end": 25.156
+ },
+ {
+  "word": "grandfather's",
+  "start": 25.196,
+  "end": 25.725
+ },
+ {
+  "word": "wartime",
+  "start": 25.765,
+  "end": 26.068
+ },
+ {
+  "word": "advice,",
+  "start": 26.108,
+  "end": 26.411
+ },
+ {
+  "word": "he",
+  "start": 26.451,
+  "end": 26.564
+ },
+ {
+  "word": "saved",
+  "start": 26.604,
+  "end": 26.831
+ },
+ {
+  "word": "urine",
+  "start": 26.871,
+  "end": 27.098
+ },
+ {
+  "word": "in",
+  "start": 27.138,
+  "end": 27.252
+ },
+ {
+  "word": "a",
+  "start": 27.292,
+  "end": 27.367
+ },
+ {
+  "word": "spare",
+  "start": 27.407,
+  "end": 27.634
+ },
+ {
+  "word": "bottle,",
+  "start": 27.674,
+  "end": 27.977
+ },
+ {
+  "word": "rationing",
+  "start": 28.017,
+  "end": 28.395
+ },
+ {
+  "word": "every",
+  "start": 28.435,
+  "end": 28.662
+ },
+ {
+  "word": "sip.",
+  "start": 28.702,
+  "end": 28.892
+ },
+ {
+  "word": "A",
+  "start": 28.892,
+  "end": 28.974
+ },
+ {
+  "word": "helicopter",
+  "start": 29.014,
+  "end": 29.47
+ },
+ {
+  "word": "passed,",
+  "start": 29.51,
+  "end": 29.842
+ },
+ {
+  "word": "but",
+  "start": 29.882,
+  "end": 30.048
+ },
+ {
+  "word": "his",
+  "start": 30.088,
+  "end": 30.253
+ },
+ {
+  "word": "tiny",
+  "start": 30.293,
+  "end": 30.5
+ },
+ {
+  "word": "flare",
+  "start": 30.54,
+  "end": 30.789
+ },
+ {
+  "word": "went",
+  "start": 30.829,
+  "end": 31.036
+ },
+ {
+  "word": "unseen",
+  "start": 31.076,
+  "end": 31.366
+ },
+ {
+  "word": "in",
+  "start": 31.406,
+  "end": 31.531
+ },
+ {
+  "word": "the",
+  "start": 31.571,
+  "end": 31.736
+ },
+ {
+  "word": "desert",
+  "start": 31.776,
+  "end": 32.067
+ },
+ {
+  "word": "sun.",
+  "start": 32.107,
+  "end": 32.314
+ },
+ {
+  "word": "He",
+  "start": 32.314,
+  "end": 32.439
+ },
+ {
+  "word": "sheltered",
+  "start": 32.479,
+  "end": 32.896
+ },
+ {
+  "word": "in",
+  "start": 32.936,
+  "end": 33.061
+ },
+ {
+  "word": "an",
+  "start": 33.101,
+  "end": 33.226
+ },
+ {
+  "word": "abandoned",
+  "start": 33.266,
+  "end": 33.684
+ },
+ {
+  "word": "marabout",
+  "start": 33.724,
+  "end": 34.099
+ },
+ {
+  "word": "shrine,",
+  "start": 34.139,
+  "end": 34.473
+ },
+ {
+  "word": "planted",
+  "start": 34.513,
+  "end": 34.847
+ },
+ {
+  "word": "an",
+  "start": 34.887,
+  "end": 35.012
+ },
+ {
+  "word": "Italian",
+  "start": 35.052,
+  "end": 35.386
+ },
+ {
+  "word": "flag,",
+  "start": 35.426,
+  "end": 35.676
+ },
+ {
+  "word": "and",
+  "start": 35.716,
+  "end": 35.883
+ },
+ {
+  "word": "ate",
+  "start": 35.923,
+  "end": 36.09
+ },
+ {
+  "word": "bats,",
+  "start": 36.13,
+  "end": 36.38
+ },
+ {
+  "word": "lizards",
+  "start": 36.42,
+  "end": 36.754
+ },
+ {
+  "word": "and",
+  "start": 36.794,
+  "end": 36.961
+ },
+ {
+  "word": "beetles.",
+  "start": 37.001,
+  "end": 37.377
+ },
+ {
+  "word": "Another",
+  "start": 37.377,
+  "end": 37.731
+ },
+ {
+  "word": "aircraft",
+  "start": 37.771,
+  "end": 38.169
+ },
+ {
+  "word": "missed",
+  "start": 38.209,
+  "end": 38.518
+ },
+ {
+  "word": "his",
+  "start": 38.558,
+  "end": 38.735
+ },
+ {
+  "word": "smoke",
+  "start": 38.775,
+  "end": 39.041
+ },
+ {
+  "word": "in",
+  "start": 39.081,
+  "end": 39.213
+ },
+ {
+  "word": "a",
+  "start": 39.253,
+  "end": 39.342
+ },
+ {
+  "word": "second",
+  "start": 39.382,
+  "end": 39.692
+ },
+ {
+  "word": "sandstorm.",
+  "start": 39.732,
+  "end": 40.218
+ },
+ {
+  "word": "Despair",
+  "start": 40.218,
+  "end": 40.609
+ },
+ {
+  "word": "nearly",
+  "start": 40.649,
+  "end": 40.991
+ },
+ {
+  "word": "ended",
+  "start": 41.031,
+  "end": 41.324
+ },
+ {
+  "word": "him,",
+  "start": 41.364,
+  "end": 41.609
+ },
+ {
+  "word": "but",
+  "start": 41.649,
+  "end": 41.844
+ },
+ {
+  "word": "morning",
+  "start": 41.884,
+  "end": 42.275
+ },
+ {
+  "word": "brought",
+  "start": 42.315,
+  "end": 42.706
+ },
+ {
+  "word": "resolve.",
+  "start": 42.746,
+  "end": 43.186
+ },
+ {
+  "word": "Think",
+  "start": 43.186,
+  "end": 43.431
+ },
+ {
+  "word": "of",
+  "start": 43.471,
+  "end": 43.593
+ },
+ {
+  "word": "a",
+  "start": 43.633,
+  "end": 43.715
+ },
+ {
+  "word": "body",
+  "start": 43.755,
+  "end": 43.959
+ },
+ {
+  "word": "as",
+  "start": 43.999,
+  "end": 44.121
+ },
+ {
+  "word": "a",
+  "start": 44.161,
+  "end": 44.243
+ },
+ {
+  "word": "leaking",
+  "start": 44.283,
+  "end": 44.609
+ },
+ {
+  "word": "water",
+  "start": 44.649,
+  "end": 44.894
+ },
+ {
+  "word": "tank:",
+  "start": 44.934,
+  "end": 45.178
+ },
+ {
+  "word": "every",
+  "start": 45.218,
+  "end": 45.463
+ },
+ {
+  "word": "drop",
+  "start": 45.503,
+  "end": 45.707
+ },
+ {
+  "word": "bought",
+  "start": 45.747,
+  "end": 46.033
+ },
+ {
+  "word": "another",
+  "start": 46.073,
+  "end": 46.399
+ },
+ {
+  "word": "hour.",
+  "start": 46.439,
+  "end": 46.684
+ },
+ {
+  "word": "He",
+  "start": 46.684,
+  "end": 46.802
+ },
+ {
+  "word": "walked",
+  "start": 46.842,
+  "end": 47.119
+ },
+ {
+  "word": "at",
+  "start": 47.159,
+  "end": 47.278
+ },
+ {
+  "word": "dawn",
+  "start": 47.318,
+  "end": 47.515
+ },
+ {
+  "word": "and",
+  "start": 47.555,
+  "end": 47.714
+ },
+ {
+  "word": "evening,",
+  "start": 47.754,
+  "end": 48.109
+ },
+ {
+  "word": "rested",
+  "start": 48.149,
+  "end": 48.426
+ },
+ {
+  "word": "in",
+  "start": 48.466,
+  "end": 48.585
+ },
+ {
+  "word": "shade,",
+  "start": 48.625,
+  "end": 48.902
+ },
+ {
+  "word": "squeezed",
+  "start": 48.942,
+  "end": 49.297
+ },
+ {
+  "word": "roots,",
+  "start": 49.337,
+  "end": 49.614
+ },
+ {
+  "word": "and",
+  "start": 49.654,
+  "end": 49.812
+ },
+ {
+  "word": "hunted",
+  "start": 49.852,
+  "end": 50.129
+ },
+ {
+  "word": "snakes",
+  "start": 50.169,
+  "end": 50.446
+ },
+ {
+  "word": "and",
+  "start": 50.486,
+  "end": 50.644
+ },
+ {
+  "word": "lizards.",
+  "start": 50.684,
+  "end": 51.04
+ },
+ {
+  "word": "On",
+  "start": 51.04,
+  "end": 51.182
+ },
+ {
+  "word": "day",
+  "start": 51.222,
+  "end": 51.411
+ },
+ {
+  "word": "eight,",
+  "start": 51.451,
+  "end": 51.783
+ },
+ {
+  "word": "an",
+  "start": 51.823,
+  "end": 51.965
+ },
+ {
+  "word": "oasis",
+  "start": 52.005,
+  "end": 52.289
+ },
+ {
+  "word": "puddle",
+  "start": 52.329,
+  "end": 52.661
+ },
+ {
+  "word": "appeared.",
+  "start": 52.701,
+  "end": 53.175
+ },
+ {
+  "word": "His",
+  "start": 53.175,
+  "end": 53.336
+ },
+ {
+  "word": "swollen",
+  "start": 53.376,
+  "end": 53.7
+ },
+ {
+  "word": "throat",
+  "start": 53.74,
+  "end": 54.023
+ },
+ {
+  "word": "forced",
+  "start": 54.063,
+  "end": 54.346
+ },
+ {
+  "word": "him",
+  "start": 54.386,
+  "end": 54.548
+ },
+ {
+  "word": "to",
+  "start": 54.588,
+  "end": 54.709
+ },
+ {
+  "word": "sip",
+  "start": 54.749,
+  "end": 54.911
+ },
+ {
+  "word": "for",
+  "start": 54.951,
+  "end": 55.112
+ },
+ {
+  "word": "hours.",
+  "start": 55.152,
+  "end": 55.436
+ },
+ {
+  "word": "Next",
+  "start": 55.436,
+  "end": 55.659
+ },
+ {
+  "word": "day,",
+  "start": 55.699,
+  "end": 55.922
+ },
+ {
+  "word": "goat",
+  "start": 55.962,
+  "end": 56.185
+ },
+ {
+  "word": "tracks",
+  "start": 56.225,
+  "end": 56.538
+ },
+ {
+  "word": "led",
+  "start": 56.578,
+  "end": 56.756
+ },
+ {
+  "word": "to",
+  "start": 56.796,
+  "end": 56.93
+ },
+ {
+  "word": "a",
+  "start": 56.97,
+  "end": 57.06
+ },
+ {
+  "word": "Tuareg",
+  "start": 57.1,
+  "end": 57.412
+ },
+ {
+  "word": "girl,",
+  "start": 57.452,
+  "end": 57.72
+ },
+ {
+  "word": "her",
+  "start": 57.76,
+  "end": 57.939
+ },
+ {
+  "word": "grandmother,",
+  "start": 57.979,
+  "end": 58.559
+ },
+ {
+  "word": "mint",
+  "start": 58.599,
+  "end": 58.822
+ },
+ {
+  "word": "tea",
+  "start": 58.862,
+  "end": 59.041
+ },
+ {
+  "word": "and",
+  "start": 59.081,
+  "end": 59.259
+ },
+ {
+  "word": "a",
+  "start": 59.299,
+  "end": 59.389
+ },
+ {
+  "word": "camel.",
+  "start": 59.429,
+  "end": 59.741
+ },
+ {
+  "word": "He",
+  "start": 59.741,
+  "end": 59.856
+ },
+ {
+  "word": "had",
+  "start": 59.896,
+  "end": 60.049
+ },
+ {
+  "word": "wandered",
+  "start": 60.089,
+  "end": 60.434
+ },
+ {
+  "word": "two",
+  "start": 60.474,
+  "end": 60.628
+ },
+ {
+  "word": "hundred",
+  "start": 60.668,
+  "end": 60.974
+ },
+ {
+  "word": "ninety",
+  "start": 61.014,
+  "end": 61.282
+ },
+ {
+  "word": "one",
+  "start": 61.322,
+  "end": 61.476
+ },
+ {
+  "word": "kilometres",
+  "start": 61.516,
+  "end": 61.937
+ },
+ {
+  "word": "into",
+  "start": 61.977,
+  "end": 62.169
+ },
+ {
+  "word": "Algeria,",
+  "start": 62.209,
+  "end": 62.554
+ },
+ {
+  "word": "losing",
+  "start": 62.594,
+  "end": 62.862
+ },
+ {
+  "word": "fifteen",
+  "start": 62.902,
+  "end": 63.208
+ },
+ {
+  "word": "kilos.",
+  "start": 63.248,
+  "end": 63.517
+ },
+ {
+  "word": "Recovery",
+  "start": 63.517,
+  "end": 63.966
+ },
+ {
+  "word": "took",
+  "start": 64.006,
+  "end": 64.255
+ },
+ {
+  "word": "almost",
+  "start": 64.295,
+  "end": 64.644
+ },
+ {
+  "word": "two",
+  "start": 64.684,
+  "end": 64.884
+ },
+ {
+  "word": "years.",
+  "start": 64.924,
+  "end": 65.273
+ },
+ {
+  "word": "Then",
+  "start": 65.273,
+  "end": 65.472
+ },
+ {
+  "word": "Mauro",
+  "start": 65.512,
+  "end": 65.75
+ },
+ {
+  "word": "returned",
+  "start": 65.79,
+  "end": 66.148
+ },
+ {
+  "word": "to",
+  "start": 66.188,
+  "end": 66.308
+ },
+ {
+  "word": "race",
+  "start": 66.348,
+  "end": 66.546
+ },
+ {
+  "word": "the",
+  "start": 66.586,
+  "end": 66.745
+ },
+ {
+  "word": "Sahara",
+  "start": 66.785,
+  "end": 67.064
+ },
+ {
+  "word": "again.",
+  "start": 67.104,
+  "end": 67.382
+ }
+]

@@ -1,0 +1,81 @@
+{
+ "duration_s": 67.382,
+ "flash": [
+  114,
+  118
+ ],
+ "fps": 30,
+ "note": "hook: Mauro alone in dunes, bottle, stars; setting: Marathon des Sables start arch, tents, runners (flash 114); training/checkpoint: runners, table of water bottles, official; day four sandstorm: streaks, Mauro keeps running; luckily/unluckily: empty desert, nearly empty bottle, markers gone; grandfather memory + spare bottle; helicopter crosses, tiny flare rises unseen; marabout shrine, Italian flag, bats, lizards/beetles; aircraft + smoke, second storm, despair sit -> morning resolve stand (golden); leaking water tank analogy, drips; dawn/evening walk golden, shade tree, snake/lizard; oasis puddle, palms, sipping seated; Tuareg camp: girl, grandmother, women, goats, camel, mint tea; Algeria border flags, recovery, returned to race golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 114
+  },
+  {
+   "id": 2,
+   "a": 114,
+   "b": 283
+  },
+  {
+   "id": 3,
+   "a": 283,
+   "b": 400
+  },
+  {
+   "id": 4,
+   "a": 400,
+   "b": 575
+  },
+  {
+   "id": 5,
+   "a": 575,
+   "b": 735
+  },
+  {
+   "id": 6,
+   "a": 735,
+   "b": 867
+  },
+  {
+   "id": 7,
+   "a": 867,
+   "b": 969
+  },
+  {
+   "id": 8,
+   "a": 969,
+   "b": 1121
+  },
+  {
+   "id": 9,
+   "a": 1121,
+   "b": 1296
+  },
+  {
+   "id": 10,
+   "a": 1296,
+   "b": 1401
+  },
+  {
+   "id": 11,
+   "a": 1401,
+   "b": 1531
+  },
+  {
+   "id": 12,
+   "a": 1531,
+   "b": 1663
+  },
+  {
+   "id": 13,
+   "a": 1663,
+   "b": 1792
+  },
+  {
+   "id": 14,
+   "a": 1792,
+   "b": 2021
+  }
+ ]
+}
